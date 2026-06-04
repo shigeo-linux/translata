@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Translata
+Comment=Translate German PDFs to English
+Exec=/opt/translata/venv/bin/python3 /opt/translata/translata.py %f
+Icon=/opt/translata/translata.svg
+Type=Application
+Categories=Office;Utility;
+MimeType=application/pdf;
+StartupWMClass=com.translata.app

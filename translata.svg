@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Document -->
+  <rect x="5" y="3" width="26" height="34" rx="3" fill="#f5f0e8" stroke="#c8a96e" stroke-width="1.5"/>
+  <polygon points="23,3 31,11 23,11" fill="#e8d8b0"/>
+  <line x1="23" y1="3" x2="23" y2="11" stroke="#c8a96e" stroke-width="1.5"/>
+  <!-- Text lines -->
+  <rect x="9" y="15" width="18" height="2" rx="1" fill="#a09070"/>
+  <rect x="9" y="20" width="14" height="2" rx="1" fill="#a09070"/>
+  <rect x="9" y="25" width="16" height="2" rx="1" fill="#a09070"/>
+  <rect x="9" y="30" width="11" height="2" rx="1" fill="#a09070"/>
+  <!-- Arrow -->
+  <line x1="33" y1="24" x2="44" y2="24" stroke="#5580cc" stroke-width="2.5" stroke-linecap="round"/>
+  <polyline points="40,20 44,24 40,28" stroke="#5580cc" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- DE label -->
+  <text x="6" y="46" font-family="sans-serif" font-size="7" font-weight="bold" fill="#c8a96e">DE</text>
+  <!-- EN label -->
+  <text x="36" y="46" font-family="sans-serif" font-size="7" font-weight="bold" fill="#5580cc">EN</text>
+</svg>
