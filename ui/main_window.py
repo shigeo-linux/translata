@@ -423,9 +423,7 @@ class MainWindow(Gtk.ApplicationWindow):
         dialog = SettingsDialog(self, self.config)
         resp = dialog.run()
         if resp == Gtk.ResponseType.OK:
-            key, model = dialog.get_values()
-            self.config.api_key = key
-            self.config.model = model
+            self.config.api_key = dialog.get_values()
             self.config.save()
             self.api = APIClient(self.config)
             self._check_api_key()

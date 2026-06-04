@@ -12,7 +12,7 @@ An AI-powered German-to-English PDF translator for Linux. Open any German PDF, c
 - **Save as PDF** — exports a clean A4 document with the translated text
 - **Save as TXT** — plain text export
 - **Copy to clipboard** — paste the translation anywhere instantly
-- **Model choice** — use Claude, GPT-4, Gemini, or any model available on OpenRouter
+- **Automatic model selection** — uses OpenRouter Auto to route each request to the most efficient model
 
 ---
 
@@ -96,14 +96,9 @@ pip3 install --user pytesseract
 
 ---
 
-## Recommended models (via OpenRouter)
+## Model selection
 
-| Model | Notes |
-|---|---|
-| `anthropic/claude-3.5-sonnet` | Best overall translation quality (default) |
-| `openai/gpt-4o` | Strong alternative |
-| `openai/gpt-4o-mini` | Faster, lower cost |
-| `google/gemini-pro-1.5` | Long context window |
+Translata uses **OpenRouter Auto** (`openrouter/auto`), which automatically routes each request to the most efficient available model. No manual model selection is needed.
 
 ---
 
